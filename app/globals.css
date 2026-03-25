@@ -24,3 +24,27 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ── Mines 游戏动画 ── */
+@keyframes gem-reveal {
+  0% { transform: scale(0.4) rotateY(90deg); opacity: 0; }
+  60% { transform: scale(1.15) rotateY(-10deg); opacity: 1; }
+  100% { transform: scale(1) rotateY(0deg); opacity: 1; }
+}
+
+@keyframes mine-explode {
+  0% { transform: scale(0.4); opacity: 0; }
+  40% { transform: scale(1.3); opacity: 1; }
+  60% { transform: scale(0.95); }
+  80% { transform: scale(1.08); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-gem-reveal  { animation: gem-reveal  0.35s ease-out forwards; }
+.animate-mine-explode { animation: mine-explode 0.45s ease-out forwards; }
+.animate-fade-in      { animation: fade-in      0.3s ease-out forwards; }

@@ -6,6 +6,7 @@ export default function Page() {
       <Link href="/crash">Crash</Link>
       <Link href="/double">Double</Link>
       <Link href="/plinko">Plinko</Link>
+      <Link href="/mines">Mines</Link>
     </div>
   );
 }
